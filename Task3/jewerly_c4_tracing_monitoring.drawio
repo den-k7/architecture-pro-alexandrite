@@ -290,6 +290,19 @@
           <mxGeometry relative="1" as="geometry">
           </mxGeometry>
         </mxCell>
+        <object placeholders="1" c4Name="Order flow state" c4Type="Container" c4Technology="PostgreSQL" c4Description="Состояние незавершённых заказов: последний статус, время перехода, trace_id, отметка проверки" label='&lt;font style="font-size: 16px"&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style="font-size: 11px"&gt;&lt;font color="#FFFFFF"&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id="mon-state">
+          <mxCell style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#008A00;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#005700;metaEdit=1;" vertex="1" parent="1">
+            <mxGeometry x="2440" y="1120" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="mon-e8" value="состояние заказов [JDBC]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#008A00;strokeWidth=2;fontColor=#005700;labelBackgroundColor=#FFFFFF;fontSize=11;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="mon-flow" target="mon-state">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2300" y="1090" />
+              <mxPoint x="2560" y="1090" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
